@@ -190,7 +190,25 @@ public class Main {
      *  TODO 3.b: Save the state of Penguin to output penguin.txt file
      *  TODO 3.c: Save the state of Dolphin to output dolphin.txt file
      */
+    public static void writeObjectsToFile(Tiger tiger, Penguin penguin, Dolphin dolphin){
+        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("tiger.txt"))) {
+            oos.writeObject(tiger);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
 
+        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("penguin.txt"))) {
+            oos.writeObject(penguin);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+
+        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream("dolphin.txt"))) {
+            oos.writeObject(dolphin);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
 
     /**
      * TODO 3: End
@@ -203,6 +221,7 @@ public class Main {
      * TODO 4.c: Print the save state of Dolphin from the file dolphin.txt
      */
     
+
     /**
      * TODO 4: End
      */
