@@ -139,6 +139,9 @@ public class Main {
                  * object state of the animal into the file
                  */
                 case 4:
+                    System.out.println("Saving animal states to files...");
+                    writeObjectsToFile(tigerObject, penguinObject, dolphinObject);
+                    break;
 
                 /**
                  * TODO 6: Introduce case 5 to call the readObjectsFromFile method to
