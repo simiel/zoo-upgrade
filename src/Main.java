@@ -148,6 +148,9 @@ public class Main {
                  * fetch the object state of the animal from the file to display on screen
                  */
                 case 5:
+                    System.out.println("Reading and displaying saved animal states from files...");
+                    readObjectsFromFile();
+                    break;
 
                 default:
                     System.out.println("Sorry no such animal available.");
