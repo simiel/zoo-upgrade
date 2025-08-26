@@ -54,4 +54,12 @@ public class Tiger extends Animal implements Walk, Serializable {
         System.out.println("Tiger: I am moving at the speed " + speed);
     }
 
+    @Override
+    public String toString() {
+        return "Tiger{" +
+                "numberOfStripes=" + numberOfStripes +
+                ", speed=" + speed +
+                ", soundLevel=" + soundLevel +
+                '}';
+    }
 }

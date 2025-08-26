@@ -48,4 +48,12 @@ public class Dolphin extends Animal implements Swim, Serializable {
         System.out.println("Dolphin: I am swimming at the speed " + swimmingSpeed);
     }
 
+    @Override
+    public String toString(){
+        return "Dolphin{" +
+                "color='" + color + '\'' +
+                ", swimmingSpeed=" + swimmingSpeed +
+                '}';
+    }
+
 }
