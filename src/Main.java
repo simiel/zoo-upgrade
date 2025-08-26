@@ -221,7 +221,28 @@ public class Main {
      * TODO 4.c: Print the save state of Dolphin from the file dolphin.txt
      */
     
+    public static void readObjectsFromFile(){
+        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream("tiger.txt"))) {
+            Tiger tiger = (Tiger) ois.readObject();
+            System.out.println(tiger);
+        } catch (IOException | ClassNotFoundException e) {
+            e.printStackTrace();
+        }
 
+        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream("penguin.txt"))) {
+            Penguin penguin = (Penguin) ois.readObject();
+            System.out.println(penguin);
+        } catch (IOException | ClassNotFoundException e) {
+            e.printStackTrace();
+        }
+
+        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream("dolphin.txt"))) {
+            Dolphin dolphin = (Dolphin) ois.readObject();
+            System.out.println(dolphin);
+        } catch (IOException | ClassNotFoundException e) {
+            e.printStackTrace();
+        }
+    }
     /**
      * TODO 4: End
      */
