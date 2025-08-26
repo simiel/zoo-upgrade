@@ -3,7 +3,8 @@ import java.io.Serializable;
 /**
  * TODO 1.b: Implement serializable interface for class Penguin
  */
-public class Penguin extends Animal implements Walk, Swim {
+public class Penguin extends Animal implements Walk, Swim, Serializable {
+    private static final long serialVersionUID = 1L;
 
     boolean isSwimming;
     int walkSpeed;

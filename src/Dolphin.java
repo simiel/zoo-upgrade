@@ -3,7 +3,9 @@ import java.io.Serializable;
 /**
  * TODO 1.c: Implement serializable interface for class Dolphin
  */
-public class Dolphin extends Animal implements Swim {
+public class Dolphin extends Animal implements Swim, Serializable {
+
+    private static final long serialVersionUID = 1L;
 
     // property for color of dolphin
     String color;
